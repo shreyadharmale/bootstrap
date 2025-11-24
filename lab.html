@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>lab test</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section>
+        <section class="container-fluid" id="header">
+            <div class="row">
+                <div class="col-12 ">
+                    <nav class="navbar navbar-expand-md">
+                        <div class="container-fluid">
+                            <a class="navbar-brand" href="#">
+                                <h1>PRACTO</h1>
+                            </a>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+
+                            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center">
+                                    <li class="nav-item"><a class="nav-link" href="finding.html">Find Doctors</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="video.html">Video Consult</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="index.html">Medicines</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="lab.html">Lab Tests</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="surgeries.html">Surgeries</a></li>
+                                </ul>
+
+                                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                                        <li class="nav-item dropdown">
+                                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                                                data-bs-toggle="dropdown" aria-expanded="false">
+                                                For corporates
+                                            </a>
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item" href="#">Health & Wellness plans</a></li>
+                                                <li><a class="dropdown-item" href="#">Group Insurance</a></li>
+
+                                            </ul>
+                                        </li>
+                                        <li class="nav-item dropdown">
+                                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                                                data-bs-toggle="dropdown" aria-expanded="false">
+                                                For providers
+                                            </a>
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item" href="#">Practo Prime</a></li>
+                                                <li><a class="dropdown-item" href="#">Software for providers</a></li>
+                                                <li><a class="dropdown-item" href="#">List your practice for free</a>
+                                                </li>
+
+                                            </ul>
+                                        </li>
+                                        <li class="nav-item dropdown">
+                                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                                                data-bs-toggle="dropdown" aria-expanded="false">
+                                                Security & help
+                                            </a>
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item" href="#">Data Security</a></li>
+                                                <li><a class="dropdown-item" href="#">Help</a></li>
+
+                                            </ul>
+                                        </li>
+                                    </ul>
+
+
+
+                                </div>
+                    </nav>
+                </div>
+            </div>
+
+            <div class="container my-4">
+                <div class="row justify-content-center">
+                    <div class="col-11 col-md-8 col-lg-6">
+                        <div class="input-group">
+                            <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+                            <input type="text" class="form-control"
+                                placeholder="Search for medicines, health products and more">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section> <!--end of header-->
+    </section>
+
+
+    <!-- TOP SEARCH BAR -->
+    <div class="container my-3">
+        <div class="row g-2">
+
+            <!-- CITY DROPDOWN -->
+            <div class="col-md-5 col-12">
+                <select class="form-select form-select-sm">
+                    <option selected>Select any city or locality</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Pune">Pune</option>
+                    <option value="Delhi">Delhi</option>
+                    <option value="Bangalore">Bangalore</option>
+                    <option value="Hyderabad">Hyderabad</option>
+                    <option value="Chennai">Chennai</option>
+                </select>
+            </div>
+
+            <!-- SEARCH BAR -->
+            <div class="col-md-6 col-10">
+                <div class="input-group input-group-sm">
+                    <input type="text" class="form-control" placeholder="Search for Tests, Packages and Profiles">
+                    <span class="input-group-text">
+                        <i class="bi bi-search"></i>
+                    </span>
+                </div>
+            </div>
+
+            <!-- CART BUTTON -->
+            <div class="col-md-1 col-2 text-end">
+                <button class="btn btn-outline-secondary btn-sm w-100">
+                    Cart
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    </div>
+
+
+
+
+
+    <div class="container py-4">
+
+        <!-- HELP BOX -->
+        <div class="help-box d-flex align-items-center mb-4 shadow-sm">
+            <img src="https://i.imgur.com/ZK7Y9WJ.png" alt="" class="rounded-circle me-3" width="60">
+            <div>
+                <h5 class="mb-1">Need help with booking your test?</h5>
+                <p class="mb-0 text-muted">Our experts are here to help you</p>
+            </div>
+            <div class="ms-auto fw-bold">
+                <i class="bi bi-telephone-fill me-1"></i> +91 8045684087
+            </div>
+        </div>
+
+        <!-- AD BANNER -->
+        <div class="p-4 bg-white rounded shadow-sm mb-4">
+            <div class="row align-items-center">
+                <div class="col-md-9">
+                    <h4 class="mb-1">Sonography and X-ray Centre</h4>
+                    <p class="text-muted mb-0">dr Bhate Diagnostic...</p>
+                </div>
+                <div class="col-md-3 text-end">
+                    <button class="btn btn-success px-4">OPEN</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- TOP TESTS HEADING -->
+        <h4 class="fw-bold mb-3">Top Booked Diagnostic Tests</h4>
+
+        <!-- SCROLLABLE TEST CARDS -->
+        <div class="scroll-row">
+
+            <!-- CARD 1 -->
+            <div class="col">
+                <div class="test-card shadow-sm">
+                    <h6 class="fw-bold">Thyroid Profile</h6>
+                    <p class="text-muted small">Known as Thyroid Profile Total Blood</p>
+                    <p class="small">E-Reports on next day</p>
+                    <h5>₹350</h5>
+                    <button class="btn btn-primary w-100 mt-2">ADD</button>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="col">
+                <div class="test-card shadow-sm">
+                    <h6 class="fw-bold">Complete Blood Count</h6>
+                    <p class="text-muted small">Known as Complete Blood Count Automated Blood</p>
+                    <p class="small">E-Reports on next day</p>
+                    <h5>₹260</h5>
+                    <button class="btn btn-primary w-100 mt-2">ADD</button>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="col">
+                <div class="test-card shadow-sm">
+                    <h6 class="fw-bold">Lipid Profile</h6>
+                    <p class="text-muted small">Known as Lipid Profile Blood</p>
+                    <p class="small">E-Reports on next day</p>
+                    <h5>₹599</h5>
+                    <button class="btn btn-primary w-100 mt-2">ADD</button>
+                </div>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="col">
+                <div class="test-card shadow-sm">
+                    <h6 class="fw-bold">Liver Function Test</h6>
+                    <p class="text-muted small">Known as Liver Function Tests Blood</p>
+                    <p class="small">E-Reports on next day</p>
+                    <h5>₹900</h5>
+                    <button class="btn btn-primary w-100 mt-2">ADD</button>
+                </div>
+            </div>
+
+            <!-- CARD 5 -->
+            <div class="col">
+                <div class="test-card shadow-sm">
+                    <h6 class="fw-bold">Dengue NS 1</h6>
+                    <p class="text-muted small">Known as Dengue Ns1 Antigen Pcr Blood</p>
+                    <p class="small">E-Reports in 3 days</p>
+                    <h5>₹441</h5>
+                    <button class="btn btn-primary w-100 mt-2">ADD</button>
+                </div>
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+
+    <div class="container my-5">
+
+        <h3 class="fw-bold text-center mb-4">Find Tests by Health Concern</h3>
+
+        <div class="position-relative">
+
+            <!-- LEFT ARROW -->
+            <button
+                class="btn btn-light shadow rounded-circle position-absolute top-50 start-0 translate-middle-y d-none d-md-block">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+
+            <!-- SCROLLABLE WRAPPER -->
+            <div class="d-flex flex-row overflow-auto gap-4 py-3 px-5 justify-content-center">
+
+                <!-- ITEM 1 -->
+                <div class="text-center">
+                    <img src="https://www.practo.com/tests/public/images/landingpage_icons/Diabetes.svg?v=1569493559" class="rounded-circle mb-2 health-img"
+                        width="110" height="110">
+                    <div class="fw-semibold">Diabetes</div>
+                </div>
+
+                <!-- ITEM 2 -->
+                <div class="text-center">
+                    <img src="https://www.practo.com/tests/public/images/landingpage_icons/Skin.svg?v=1569493559" class="rounded-circle mb-2 health-img"
+                        width="110" height="110">
+                    <div class="fw-semibold ">Skin</div>
+                </div>
+
+                <!-- ITEM 3 -->
+                <div class="text-center">
+                    <img src="https://www.practo.com/tests/public/images/landingpage_icons/Kidney.svg?v=1569493559" class="rounded-circle mb-2 health-img"
+                        width="110" height="110">
+                    <div class="fw-semibold">Kidney</div>
+                </div>
+
+                <!-- ITEM 4 -->
+                <div class="text-center">
+                    <img src="https://www.practo.com/tests/public/images/landingpage_icons/Stomach.svg?v=1569493559" class="rounded-circle mb-2 health-img"
+                        width="110" height="110">
+                    <div class="fw-semibold">Digestion</div>
+                </div>
+
+                <!-- ITEM 5 -->
+                <div class="text-center">
+                    <img src="https://www.practo.com/tests/public/images/landingpage_icons/Cancer.svg?v=1569493559" class="rounded-circle mb-2 health-img"
+                        width="110" height="110">
+                    <div class="fw-semibold">Cancer</div>
+                </div>
+
+                <!-- ITEM 6 -->
+                <div class="text-center">
+                    <img src="https://www.practo.com/tests/public/images/landingpage_icons/Bones.svg?v=1569493559" class="rounded-circle mb-2 health-img"
+                        width="110" height="110">
+                    <div class="fw-semibold">Bone</div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT ARROW -->
+            <button
+                class="btn btn-light shadow rounded-circle position-absolute top-50 end-0 translate-middle-y d-none d-md-block">
+                <i class="bi bi-chevron-right"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+
+    <section>
+        <div class="container py-3">
+            <div class="row align-items-center">
+
+
+                <div class="col-md-6 d-flex justify-content-center justify-content-md-start mb-2"
+                    style="margin-right:-20px;">
+                    <img src="https://www.practostatic.com/consumer-home/desktop/images/1540464906/app-banner@2x.jpg"
+                        class="phone-img" style="width:90%; max-width:450px;" alt="">
+                </div>
+
+
+                <div class="col-md-6" style="margin-left:-20px;">
+
+                    <h2 class="fw-bold">Download the Practo app</h2>
+                    <p>Your home for health is one tap away.</p>
+
+                    <p>
+                        Book appointments, Order health products, Consult with a doctor online,<br>
+                        Book health checkups, store health records & read health tips.
+                    </p>
+
+                    <p class="fw-semibold mt-3">Send the link to download the app</p>
+
+
+                    <div class="input-group mb-3">
+                        <span class="input-group-text">+91</span>
+                        <input type="text" class="form-control" placeholder="Enter phone number">
+                        <button class="btn btn-info">Send app link</button>
+                    </div>
+
+
+                    <div class="d-flex gap-3">
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/play-store.3556fc81.png"
+                            width="150" alt="">
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/app-store.e30d53a6.png"
+                            width="150" alt="">
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- footer -->
+    <section>
+        <footer class="py-5" style="background-color:#25327b;">
+            <div class="container text-white">
+
+                <div class="row mb-5">
+
+                    <!-- Practo -->
+                    <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                        <h6 class="fw-bold mb-3">Practo</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white-50 text-decoration-none">About</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Blog</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Careers</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Press</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- For patients -->
+                    <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                        <h6 class="fw-bold mb-3">For patients</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white-50 text-decoration-none">Search for doctors</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Search for clinics</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Search for hospitals</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Book Diagnostic Tests</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Read health articles</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Read about medicines</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Online doctor consultation</a>
+                            </li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Order medicines</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Practo Drive</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Health app</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Book Full Body Checkups</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Practo Plus</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- For doctors -->
+                    <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                        <h6 class="fw-bold mb-3">For doctors</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white-50 text-decoration-none">Practo Consult</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Practo Health Feed</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Practo Profile</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Online Doctor Consultation</a>
+                            </li>
+                        </ul>
+
+                        <h6 class="fw-bold mt-4 mb-3">For clinics</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white-50 text-decoration-none">Ray by Practo</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Practo Reach</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Ray Tab</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Practo Pro</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- For hospitals -->
+                    <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                        <h6 class="fw-bold mb-3">For hospitals</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white-50 text-decoration-none">Insta by Practo</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Qikwell by Practo</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Practo Profile</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Practo Reach</a></li>
+                        </ul>
+
+                        <h6 class="fw-bold mt-4 mb-3">For Corporates</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white-50 text-decoration-none">Wellness Plans</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- More + Social -->
+                    <div class="col-lg-2 col-md-4 col-sm-6 mb-4">
+                        <h6 class="fw-bold mb-3">More</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white-50 text-decoration-none">Help</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Developers</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Privacy Policy</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Terms & Conditions</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Subscribers</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Healthcare directory</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Practo Health Wiki</a></li>
+                        </ul>
+
+                        <h6 class="fw-bold mt-4 mb-3">Social</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white-50 text-decoration-none">Facebook</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">Twitter</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">LinkedIn</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">YouTube</a></li>
+                            <li><a href="#" class="text-white-50 text-decoration-none">GitHub</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Logo + Copyright -->
+                <div class="text-center mt-4">
+                    <h1 class="fw-bold text-white">
+                        <span style="color:#4dd0e1;">●</span> practo <span style="color:#4dd0e1;">●</span>
+                    </h1>
+                    <p class="text-white-50 mb-0">Copyright © 2017, Practo. All rights reserved.</p>
+                </div>
+
+            </div>
+        </footer>
+
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

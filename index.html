@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Practo_web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<header>
+    <!--header part-->
+    <section class="container-fluid" id="mainwrapper">
+        <section class="container-fluid" id="header">
+            <div class="row">
+                <div class="col-12 ">
+                    <nav class="navbar navbar-expand-md">
+                        <div class="container-fluid">
+                            <a class="navbar-brand" href="#">
+                                <h1>PRACTO</h1>
+                            </a>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+
+                            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center">
+                                    <li class="nav-item"><a class="nav-link" href="finding.html">Find Doctors</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="video.html">Video Consult</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="index.html">Medicines</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="lab.html">Lab Tests</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="surgeries.html">Surgeries</a></li>
+                                </ul>
+
+                                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                                        <li class="nav-item dropdown">
+                                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                                                data-bs-toggle="dropdown" aria-expanded="false">
+                                                For corporates
+                                            </a>
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item" href="#">Health & Wellness plans</a></li>
+                                                <li><a class="dropdown-item" href="#">Group Insurance</a></li>
+
+                                            </ul>
+                                        </li>
+                                        <li class="nav-item dropdown">
+                                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                                                data-bs-toggle="dropdown" aria-expanded="false">
+                                                For providers
+                                            </a>
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item" href="#">Practo Prime</a></li>
+                                                <li><a class="dropdown-item" href="#">Software for providers</a></li>
+                                                <li><a class="dropdown-item" href="#">List your practice for free</a></li>
+
+                                            </ul>
+                                        </li>
+                                        <li class="nav-item dropdown">
+                                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                                                data-bs-toggle="dropdown" aria-expanded="false">
+                                                Security & help
+                                            </a>
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item" href="#">Data Security</a></li>
+                                                <li><a class="dropdown-item" href="#">Help</a></li>
+
+                                            </ul>
+                                        </li>
+                                        </ul>
+
+                                       
+                                       
+                                </div>
+                    </nav>
+                </div>
+            </div>
+
+            <div class="container my-4">
+                <div class="row justify-content-center">
+                    <div class="col-11 col-md-8 col-lg-6">
+                        <div class="input-group">
+                            <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+                            <input type="text" class="form-control"
+                                placeholder="Search for medicines, health products and more">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section> <!--end of header-->
+
+
+        <section>
+            <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                <div class="carousel-inner ">
+                    <div class="carousel-item active" style="background-color: rgb(161, 211, 239);">
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/full-width-3.8c8ab982.png"
+                            class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item " style="background-color: rgb(241, 252, 221);">
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/full-width-4.2a2a16cc.png"
+                            class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item" style="background-color: rgb(243, 221, 228);">
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/full-width-1.48172107.png"
+                            class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item" style="background-color: rgb(245, 222, 240);">
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/full-width-2.573c08f7.png"
+                            class="d-block w-100" alt="...">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+        </section>
+</header>
+
+<body>
+    <br>
+    <br>
+    <section class="container">
+        <h2 class="fs-3">Browse medicines & health products </h2>
+        <br>
+        <h6>Health condition</h6>
+        <div class="carousel-inner position-relative">
+            <div class="carousel-item active">
+
+                <div class="row">
+                    <div class="col-3 md-">
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/h-c-5.a8ae14dd.png"
+                            class="d-block w-100" alt="...">
+                    </div>
+                    <div class="col-3">
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/h-c-7.476668e1.png"
+                            class="d-block w-100" alt="...">
+                    </div>
+                    <div class="col-3">
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/h-c-4.5e130b77.png"
+                            class="d-block w-100" alt="...">
+                    </div>
+                    <div class="col-3">
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/h-c-2.bcd2bdc9.png"
+                            class="d-block w-100" alt="...">
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+    <section>
+        <br>
+
+        <section class="container">
+            <br>
+            <h6>Categories</h6>
+            <div class="carousel-inner ">
+                <div class="carousel-item active">
+
+                    <div class="row">
+                        <div class="col-3 md-">
+                            <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/cat-2.640dcfd5.png"
+                                class="d-block w-100" alt="...">
+                        </div>
+                        <div class="col-3">
+                            <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/cat-6.aa7d1cba.png"
+                                class="d-block w-100" alt="...">
+                        </div>
+                        <div class="col-3">
+                            <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/cat-9.5029c27e.png"
+                                class="d-block w-100" alt="...">
+                        </div>
+                        <div class="col-3">
+                            <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/cat-8.c4cbe33a.png"
+                                class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+    </section>
+
+    <section class="container my-4">
+        <h3 class="text-center mb-4">Popular Products</h3>
+
+        <div class="row g-4 justify-content-center text-center">
+
+            <!-- Product 1 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-2 d-flex justify-content-center">
+                <div class="image-container mx-auto">
+                    <img src="https://www.practostatic.com/practopedia-images/v3/res-150/nan-pro-2-refill-400gm_72569719-34de-4353-97a6-dde56823cf0f.JPG"
+                        alt="NAN PRO 2 REFILL 400GM">
+                    <div class="overlay-text">
+                        <p>NAN PRO 2 REFILL 400GM</p>
+                        <h4>Rs.845</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-2 d-flex justify-content-center">
+                <div class="image-container mx-auto">
+                    <img src="https://www.practostatic.com/practopedia-images/v3/res-150/lactogen-2-refill-400gm_c1b61cec-43d1-4f50-ac9f-29291ad4477f.JPG"
+                        alt="">
+                    <div class="overlay-text">
+                        <p>LACTOGEN 2 REFILL 400GM</p>
+                        <h4>Rs.485</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-2 d-flex justify-content-center">
+                <div class="image-container mx-auto">
+                    <img src="https://www.practostatic.com/practopedia-images/v3/res-150/apollo-pharmacy-hand-wash-lemon-grass-250ml_3f844dfb-723f-46da-8cc8-2ee1f831221e.JPG"
+                        alt="">
+                    <div class="overlay-text">
+                        <p>APOLLO PHARMACY HAND WASH LEMON GRASS 250ML</p>
+                        <h4>Rs.80</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-2 d-flex justify-content-center">
+                <div class="image-container mx-auto">
+                    <img src="https://www.practostatic.com/practopedia-images/v3/res-150/apollo-life-electro-choice-pomegranate-200ml_de60b90b-ac7b-469e-8674-fdb7377244c4.JPG"
+                        alt="">
+                    <div class="overlay-text">
+                        <p>APOLLO LIFE ELECTRO CHOICE PROMEGRANATE 200ML</p>
+                        <h4>Rs.34</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-2 d-flex justify-content-center">
+                <div class="image-container mx-auto">
+                    <img src="https://www.practostatic.com/practopedia-images/v3/res-150/apollo-life-electro-choice-pomegranate-200ml_de60b90b-ac7b-469e-8674-fdb7377244c4.JPG"
+                        alt="">
+                    <div class="overlay-text">
+                        <p>APOLLO LIFE ELECTRO CHOICE ORANGE FLAVOR 200ML</p>
+                        <h4>Rs.84</h4>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+    </section>
+    </section><!-- end of popular product section-->
+
+    <section><!--Introduction consultatant desk-->
+        <div class="container my-5">
+
+            <div class="row mb-4">
+                <!-- Left Section -->
+                <div class="col-md-6 mb-5">
+                    <p class="text-primary">INTRODUCING CONSULTATION DESK</p>
+                    <h4>
+                        Don’t self medicate. Talk to an expert. Consult a doctor in less than 2 minutes.
+                    </h4>
+
+                    <div class="service-card mt-4" style="background-color: #8FD3B6;">
+                        <h3>Chat with a</h3>
+                        <h1 class="fw-bold">DOCTOR</h1>
+
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/mar-card-1.d328c6a9.png"
+                            alt="">
+                    </div>
+                </div>
+
+                <!-- Right Section -->
+                <div class="col-md-6 mb-5">
+                    <p class="text-primary">INTRODUCING FAST DELIVERY</p>
+                    <h4>
+                        Tired of waiting in a queue? Too weak to go down and buy medicines?
+                    </h4>
+
+                    <div class="service-card mt-4" style="background-color: #9CB8DA;">
+                        <h3>Home Delivery in</h3>
+                        <h1 class="fw-bold">24 - 48 HOURS</h1>
+
+                        <!-- <div class="circle-btn">&#8250;</div> -->
+
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/mar-card-2.5a0b85e1.png"
+                            alt="">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section><!-- End Introduction consultatant desk-->
+
+    <section class="container-fluid">
+        <div class="container-fluid bg-light py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/full-width-4.2a2a16cc.png"
+                        class="img-fluid" alt="">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container text-center my-5 py-4">
+
+            <h4 class="fw-bold mb-4">What our users have to say</h4>
+
+            <div class="d-flex justify-content-center align-items-start">
+                <span class="quote me-2">❝</span>
+                <p class="text">
+                    Beautiful application with elegant UI Design. I found this app very useful.Placed Order for a few
+                    medicines and
+                    received in just two days. Same medicine costs me +100 from local shop. Recommended application.
+                    :-).
+
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <div class="container py-3">
+            <div class="row align-items-center">
+
+
+                <div class="col-md-6 d-flex justify-content-center justify-content-md-start mb-2"
+                    style="margin-right:-20px;">
+                    <img src="https://www.practostatic.com/consumer-home/desktop/images/1540464906/app-banner@2x.jpg"
+                        class="phone-img" style="width:90%; max-width:450px;" alt="">
+                </div>
+
+
+                <div class="col-md-6" style="margin-left:-20px;">
+
+                    <h2 class="fw-bold">Download the Practo app</h2>
+                    <p>Your home for health is one tap away.</p>
+
+                    <p>
+                        Book appointments, Order health products, Consult with a doctor online,<br>
+                        Book health checkups, store health records & read health tips.
+                    </p>
+
+                    <p class="fw-semibold mt-3">Send the link to download the app</p>
+
+
+                    <div class="input-group mb-3">
+                        <span class="input-group-text">+91</span>
+                        <input type="text" class="form-control" placeholder="Enter phone number">
+                        <button class="btn btn-info">Send app link</button>
+                    </div>
+
+
+                    <div class="d-flex gap-3">
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/play-store.3556fc81.png"
+                            width="150" alt="">
+                        <img src="https://www.practostatic.com/ecommerce-assets/static/media/home/desktop/app-store.e30d53a6.png"
+                            width="150" alt="">
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section><!--footer-->
+
+        <div class="container py-4">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+
+                    <h5 class="fw-bold">
+                        Order Medicines & Health Products Online : India's most reliable Online Medical Store
+                    </h5>
+
+                    <p class="mt-2">
+                        Find and buy medicines online with Practo Pharmacy. Browse through prescription medicines,
+                        OTC products, health & wellness products on an online pharmacy that provides hassle free
+                        service across 100+ cities in India. With an extensive catalogue of medicines and healthcare
+                        products provided on an extensive and easy to navigate destination for online medicine shopping,
+                        Practo Pharmacy provides added advantages which include:
+                    </p>
+
+                    <ul>
+                        <li>Automated prescription refill: Set up scheduled refills for your online medicine orders and
+                            never worry about running out of your meds</li>
+                        <li>Doorstep delivery: No more trips to the pharmacy, with on-time delivery of your medicines
+                            right to your doorstep</li>
+                        <li>Medicine order history: No more scrolling through pages to find what you need. Just check
+                            your medicine order history and re-order</li>
+                        <li>Exclusive offers and discounts: Enjoy cashbacks, flat discounts and other exclusive offers
+                            on your medicine orders</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <footer class="footer-bg text-white pt-5 pb-4">
+            <div class="container">
+
+                <!-- Footer Links -->
+                <div class="row text-start mb-5 justify-content-between">
+
+                    <div class="col-6 col-md-2 mb-4">
+                        <h6 class="fw-bold">Practo</h6>
+                        <ul class="list-unstyled mt-3">
+                            <li><a href="#" class="footer-link">About</a></li>
+                            <li><a href="#" class="footer-link">Blog</a></li>
+                            <li><a href="#" class="footer-link">Careers</a></li>
+                            <li><a href="#" class="footer-link">Press</a></li>
+                            <li><a href="#" class="footer-link">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-6 col-md-2 mb-4">
+                        <h6 class="fw-bold">For patients</h6>
+                        <ul class="list-unstyled mt-3">
+                            <li><a href="#" class="footer-link">Ask free health questions</a></li>
+                            <li><a href="#" class="footer-link">Search for doctors</a></li>
+                            <li><a href="#" class="footer-link">Search for clinics</a></li>
+                            <li><a href="#" class="footer-link">Health Feed</a></li>
+                            <li><a href="#" class="footer-link">Consult a Doctor</a></li>
+                            <li><a href="#" class="footer-link">Order medicines</a></li>
+                            <li><a href="#" class="footer-link">Practo app</a></li>
+                            <li><a href="#" class="footer-link">Practo Plus</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-6 col-md-2 mb-4">
+                        <h6 class="fw-bold">For doctors</h6>
+                        <ul class="list-unstyled mt-3">
+                            <li><a href="#" class="footer-link">Practo Consult</a></li>
+                            <li><a href="#" class="footer-link">Practo Health Feed</a></li>
+                            <li><a href="#" class="footer-link">Practo Profile</a></li>
+                        </ul>
+
+                        <h6 class="fw-bold mt-4">For Clinics</h6>
+                        <ul class="list-unstyled mt-3">
+                            <li><a href="#" class="footer-link">Ray by Practo</a></li>
+                            <li><a href="#" class="footer-link">Practo Reach</a></li>
+                            <li><a href="#" class="footer-link">Ray Tab</a></li>
+                            <li><a href="#" class="footer-link">Practo Pro</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-6 col-md-2 mb-4">
+                        <h6 class="fw-bold">For hospitals</h6>
+                        <ul class="list-unstyled mt-3">
+                            <li><a href="#" class="footer-link">Insta by Practo</a></li>
+                            <li><a href="#" class="footer-link">Qikwell by Practo</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-6 col-md-2 mb-4">
+                        <h6 class="fw-bold">More</h6>
+                        <ul class="list-unstyled mt-3">
+                            <li><a href="#" class="footer-link">Help</a></li>
+                            <li><a href="#" class="footer-link">Developers</a></li>
+                            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                            <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+                            <li><a href="#" class="footer-link">Healthcare directory</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-6 col-md-2 mb-4">
+                        <h6 class="fw-bold">Social</h6>
+                        <ul class="list-unstyled mt-3">
+                            <li><a href="#" class="footer-link">Facebook</a></li>
+                            <li><a href="#" class="footer-link">Twitter</a></li>
+                            <li><a href="#" class="footer-link">LinkedIn</a></li>
+                            <li><a href="#" class="footer-link">YouTube</a></li>
+                            <li><a href="#" class="footer-link">GitHub</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+
+                <div class="text-center mb-3">
+                    <img src="https://www.practostatic.com/ecommerce-assets/static/media/practo-footer.5fd476e2.svg"
+                        width="160">
+                </div>
+
+
+                <div class="text-center small text-white-50">
+                    Copyright © 2017, Practo. All rights reserved<br>
+                    Consult now | Email: support@practo.com
+                </div>
+
+            </div>
+        </footer>
+
+
+    </section><!--end of footer-->
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
